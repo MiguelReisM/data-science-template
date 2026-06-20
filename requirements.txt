@@ -1,0 +1,37 @@
+# Core data analysis
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+
+# Jupyter
+jupyter
+ipykernel
+
+# Excel / data I/O
+openpyxl
+
+# Environment variables (for API keys, etc.)
+python-dotenv
+
+# ─── Uncomment as needed for specific projects ───
+# Dashboards
+# streamlit
+
+# Generative AI / LLM
+# openai
+# langchain
+
+# Database
+# sqlalchemy
+# psycopg2-binary
+
+# Web scraping / requests
+# requests
+# beautifulsoup4
